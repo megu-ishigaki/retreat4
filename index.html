@@ -12,7 +12,7 @@
     :root { --blue:#267e9b; --light-blue:#71cbd5; --deep:#174f67; --gold:#b58a42; --ink:#283234; --sand:#f1fafb; }
     * { box-sizing:border-box; }
     body { margin:0; color:var(--ink); background:var(--sand); font-family:'Noto Serif JP',serif; line-height:1.9; }
-    .hero { min-height:680px; display:grid; place-items:center; position:relative; overflow:hidden; color:#fff; text-align:center; background:#234b52 url('images/hero-palm-sea.jpeg') center/cover no-repeat; }
+    .hero { min-height:680px; display:grid; place-items:center; position:relative; overflow:hidden; color:#fff; text-align:center; background:#234b52 url('images/hero-forest.jpeg') center/cover no-repeat; }
     .hero::before { content:''; position:absolute; inset:0; background:linear-gradient(180deg,rgba(9,46,63,.25),rgba(8,46,65,.74)); }
     .hero-inner { position:relative; z-index:1; max-width:780px; padding:80px 24px; }
     .eyebrow { display:inline-block; margin:0 0 16px; padding:6px 16px; border:1px solid rgba(255,255,255,.8); border-radius:99px; font-family:Outfit,sans-serif; font-size:.78rem; letter-spacing:.17em; }
@@ -40,6 +40,8 @@
     .closing { padding:85px 24px; background:var(--deep); color:#fff; text-align:center; }
     .closing p { max-width:650px; margin:24px auto 0; }
     .closing small { display:block; margin-top:40px; color:rgba(255,255,255,.66); }
+    .contact-button { display:inline-block; margin-top:30px; padding:14px 28px; border:1px solid #fff; border-radius:999px; color:#fff; text-decoration:none; font-size:.95rem; transition:.25s ease; }
+    .contact-button:hover { background:#fff; color:var(--deep); }
     @media (max-width:700px) { .hero { min-height:590px; } .section { padding:75px 0; } .detail-card { padding:28px 22px; } .gallery { grid-template-columns:1fr; } .gallery img { height:270px; } }
   </style>
 </head>
@@ -93,6 +95,7 @@
   <footer class="closing">
     <h2>石垣島で、<br>本来の私に還る。</h2>
     <p>第4回 石垣島デトックスリトリート<br>詳細は決定し次第ご案内いたします。</p>
+    <a class="contact-button" href="https://lin.ee/xbLCPCN" target="_blank" rel="noopener noreferrer">参加について問い合わせる</a>
     <small>© 2027 Megu Retreat. All Rights Reserved.</small>
   </footer>
 </body>

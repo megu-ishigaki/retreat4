@@ -43,7 +43,21 @@
     .closing small { display:block; margin-top:40px; color:rgba(255,255,255,.66); }
     .contact-button { display:inline-block; margin-top:30px; padding:14px 28px; border:1px solid #fff; border-radius:999px; color:#fff; text-decoration:none; font-size:.95rem; transition:.25s ease; }
     .contact-button:hover { background:#fff; color:var(--deep); }
-    @media (max-width:700px) { .hero { min-height:590px; } .hero-copy { font-size:0.85rem; letter-spacing:0; } .section { padding:75px 0; } .detail-card { padding:28px 22px; } .detail-row { grid-template-columns:64px minmax(0,1fr); gap:12px; } .detail-row:first-child { font-size:0.84rem; letter-spacing:0; } .mobile-break { display:block; } .gallery { grid-template-columns:1fr; } .gallery img { height:270px; } }
+    @media (max-width:700px) {
+      .hero { min-height:590px; }
+      .hero-copy { font-size:0.85rem; letter-spacing:0; }
+      .section { padding:75px 0; }
+      .intro h2 { font-size:1.2rem; letter-spacing:0; }
+      .detail-card { padding:28px 22px; }
+      .detail-row { grid-template-columns:64px minmax(0,1fr); gap:12px; }
+      .detail-row:first-child { display:block; font-size:0.84rem; letter-spacing:0; }
+      .detail-row:first-child strong, .detail-row:last-child strong { display:block; margin-bottom:4px; }
+      .detail-row:last-child { display:block; font-size:0.84rem; letter-spacing:0; }
+      .date-value { white-space:nowrap; }
+      .mobile-break { display:none; }
+      .gallery { grid-template-columns:1fr; }
+      .gallery img { height:270px; }
+    }
   </style>
 </head>
 <body>
